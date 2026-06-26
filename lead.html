@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lead Details - Mini CRM</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Lead Details</h1>
+        <a href="dashboard.html" class="btn-secondary">
+            <- Back to Dashboard
+        </a>
+    </header>
+    <section class="lead-card">
+        <h2>Client Information</h2>
+        <div id="leadInfo"></div>
+    </section>
+    <section class="notes-section">
+        <h2>Follow-up Notes</h2>
+        <div id="notesContainer">  </div>
+    </section>
+    <section class="add-note-section">
+        <h2>Add New Note</h2>
+        <textarea
+            id="noteText"
+            placeholder="Write your follow-up note here..."
+            rows="5"
+        ></textarea>
+        <button id="addNoteBtn" onclick="addNote()">Add Note</button>
+    </section>
+    <script src="js/lead.js"></script>
+</body>
+</html>

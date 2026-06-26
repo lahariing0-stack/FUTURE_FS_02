@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini CRM Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Mini CRM Dashboard</h1>
+        <button id="logoutBtn" class="btn-danger">
+            Logout
+        </button>
+    </header>
+    <section class="stats-container">
+        <div class="stat-card">
+            <h3 id="totalLeads">0</h3>
+            <p>Total Leads</p>
+        </div>
+        <div class="stat-card">
+            <h3 id="newLeads">0</h3>
+            <p>New</p>
+        </div>
+        <div class="stat-card">
+            <h3 id="contactedLeads">0</h3>
+            <p>Contacted</p>
+        </div>
+        <div class="stat-card">
+            <h3 id="convertedLeads">0</h3>
+            <p>Converted</p>
+        </div>
+    </section>
+    <section class="search-section">
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search by name, email or phone...">
+    </section>
+    <section class="table-container">
+        <table id="leadTable">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Phone</th>
+                    <th>Source</th>
+                    <th>Status</th>
+                    <th>Created</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody>
+            </tbody>
+        </table>
+    </section>
+    <script src="js/dashboard.js"></script>
+</body>
+</html>

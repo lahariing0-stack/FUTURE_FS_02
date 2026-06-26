@@ -1,0 +1,294 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    min-height: 100vh;
+}
+.login-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-card {
+    background: #fff;
+    width: 400px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.login-card h1 {
+    text-align: center;
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #666;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+.btn-login {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #2563eb;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn-login:hover {
+    background: #1d4ed8;
+}
+
+#message {
+    margin-top: 15px;
+    text-align: center;
+}
+
+.header {
+    background: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+}
+
+.header h1 {
+    color: #2563eb;
+}
+.btn-danger {
+    background: #dc2626;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btn-danger:hover {
+    background: #b91c1c;
+}
+
+.btn-secondary {
+    text-decoration: none;
+    background: #2563eb;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 6px;
+}
+
+.btn-secondary:hover {
+    background: #1d4ed8;
+}
+.stats-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+
+    padding: 25px 40px;
+}
+
+.stat-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+
+    text-align: center;
+
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.stat-card h3 {
+    font-size: 30px;
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+.search-section {
+    padding: 0 40px 20px;
+}
+
+.search-section input {
+    width: 100%;
+    padding: 12px;
+
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.table-container {
+    padding: 0 40px 40px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+thead {
+    background: #2563eb;
+    color: white;
+}
+
+th,
+td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+tr:hover {
+    background: #f8fafc;
+}
+
+select {
+    padding: 8px;
+    border-radius: 6px;
+}
+.lead-card {
+    background: white;
+    margin: 30px 40px;
+    padding: 25px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.lead-card h2 {
+    margin-bottom: 15px;
+    color: #2563eb;
+}
+
+.lead-card p {
+    margin-bottom: 10px;
+}
+.notes-section {
+    margin: 0 40px 30px;
+}
+
+.notes-section h2 {
+    margin-bottom: 15px;
+}
+
+.note {
+    background: white;
+    margin-bottom: 12px;
+    padding: 15px;
+
+    border-left: 5px solid #2563eb;
+
+    border-radius: 6px;
+
+    box-shadow: 0 1px 5px rgba(0,0,0,0.08);
+}
+.add-note-section {
+    margin: 0 40px 40px;
+}
+
+.add-note-section h2 {
+    margin-bottom: 15px;
+}
+
+.add-note-section textarea {
+    width: 100%;
+    resize: vertical;
+
+    padding: 12px;
+
+    border: 1px solid #ccc;
+    border-radius: 8px;
+
+    margin-bottom: 15px;
+}
+
+#addNoteBtn {
+    background: #2563eb;
+    color: white;
+
+    border: none;
+
+    padding: 12px 20px;
+
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#addNoteBtn:hover {
+    background: #1d4ed8;
+}
+a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+@media (max-width: 768px) {
+
+    .header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .table-container,
+    .search-section,
+    .lead-card,
+    .notes-section,
+    .add-note-section {
+        padding-left: 15px;
+        padding-right: 15px;
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+
+    .login-card {
+        width: 90%;
+    }
+}
