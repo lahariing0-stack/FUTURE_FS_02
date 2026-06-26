@@ -1,4 +1,4 @@
-# Future Interns Web Development Internship - Task 2
+# Future Interns Full Stack Web Development Internship - Task 2
 
 ## Mini CRM
 
